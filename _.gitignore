@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated PDF reports
+New_Joiners_Report.pdf
+Changes_Report.pdf
+Report.pdf
+
+# Real employee data must never be committed.
+# Only the synthetic files in sample_data/ are allowed.
+*.csv
+!sample_data/*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
